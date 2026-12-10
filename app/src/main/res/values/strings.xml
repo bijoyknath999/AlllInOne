@@ -34,6 +34,19 @@
     <string name="tool_attendance_title">Office Attendance</string>
     <string name="tool_attendance_desc">Check in/out, leave register &amp; CSV backup</string>
 
+    <!-- Job Application Tracker -->
+    <string name="tool_job_title">Job Applications</string>
+    <string name="tool_job_desc">Circulars, documents, exam dates &amp; reminders</string>
+    <string name="job_title">Job Applications</string>
+    <string name="job_add">Add job</string>
+    <string name="job_stat_active">ACTIVE</string>
+    <string name="job_stat_exams">EXAMS AHEAD</string>
+    <string name="job_stat_selected">SELECTED</string>
+    <string name="job_reminders">Reminders</string>
+    <string name="job_backup">Backup (ZIP)</string>
+    <string name="job_search_hint">Search title, organisation, roll, user ID, tracking…</string>
+    <string name="job_empty">No job applications yet.\nTap + to add a circular you want to apply for.</string>
+
     <string name="att_title">Office Attendance</string>
     <string name="att_check_in">CHECK IN</string>
     <string name="att_check_out">CHECK OUT</string>
