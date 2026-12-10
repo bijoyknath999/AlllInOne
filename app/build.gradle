@@ -22,8 +22,8 @@ android {
         applicationId "com.allinone.app"
         minSdk 28
         targetSdk 36
-        versionCode 8
-        versionName "1.7"
+        versionCode 9
+        versionName "1.8"
 
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
 
@@ -38,6 +38,9 @@ android {
 
     buildTypes {
         release {
+            // Same key as every published release (v1.7 included): an update signed with
+            // any other key is refused by Android unless the old app is uninstalled first.
+            signingConfig signingConfigs.debug
             // R8 full-mode: dead-code elimination + obfuscation
             minifyEnabled true
             // Remove unused drawables, layouts, strings, etc.

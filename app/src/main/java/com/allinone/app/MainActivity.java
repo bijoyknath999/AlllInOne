@@ -82,6 +82,11 @@ public class MainActivity extends AppCompatActivity {
             overridePendingTransition(R.anim.slide_up_fade_in, android.R.anim.fade_out);
         });
 
+        binding.cardJobTracker.setOnClickListener(v -> {
+            startActivity(new Intent(this, JobTrackerActivity.class));
+            overridePendingTransition(R.anim.slide_up_fade_in, android.R.anim.fade_out);
+        });
+
     }
 
     private void animateContent() {
@@ -116,6 +121,10 @@ public class MainActivity extends AppCompatActivity {
         Animation cardAnim7 = AnimationUtils.loadAnimation(this, R.anim.slide_up_fade_in);
         cardAnim7.setStartOffset(730);
         binding.cardAttendance.startAnimation(cardAnim7);
+
+        Animation cardAnim8 = AnimationUtils.loadAnimation(this, R.anim.slide_up_fade_in);
+        cardAnim8.setStartOffset(810);
+        binding.cardJobTracker.startAnimation(cardAnim8);
 
     }
 }

@@ -52,6 +52,10 @@
     <color name="att_out">#FF9800</color>
     <color name="att_leave">#7E7BFF</color>
 
+    <!-- Job Application Tracker module -->
+    <color name="job_accent">#3D8BFF</color>
+    <color name="job_exam">#FFB300</color>
+
     <!-- Study Focus module -->
     <color name="study_accent">#6C63FF</color>
     <color name="study_accent_dark">#4A42D6</color>
